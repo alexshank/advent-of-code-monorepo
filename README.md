@@ -10,7 +10,8 @@ advent-of-code-monorepo/
 ├── AoC-2020/    # Python solutions
 ├── AoC-2022/    # Mostly Python, some Haskell and Kotlin
 ├── AoC-2023/    # JavaScript and Haskell solutions
-└── AoC-2025/    # Python solutions
+├── AoC-2025/    # Python solutions
+└── AoC-2026/    # zsh / CLI tool solutions
 ```
 
 ## Years
@@ -51,6 +52,14 @@ Python solutions. Run any day's solution from the repo root with:
 
 ```shell
 python3 ./AoC-2025/day-01/solution.py
+```
+
+### [AoC-2026](./AoC-2026/README.md)
+
+zsh scripts built on standard CLI tools, using the same layout as AoC-2022 (`day-x.sh` with `inputs/`, `prompts/`, and `writeups/`). Run any day from inside `AoC-2026/`:
+
+```shell
+./day-1.sh
 ```
 
 ## History
