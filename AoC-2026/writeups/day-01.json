@@ -1,10 +1,11 @@
 {
-  "title": "TODO",
-  "difficulty": null,
-  "tags": ["TODO"],
+  "title": "Dusty Shed",
+  "difficulty": 1,
+  "finished": "12-04-2026",
+  "tags": ["sorting", "aggregation", "shell"],
   "quote": {
-    "text": "TODO",
-    "source": "TODO"
+    "text": "You can solve any Advent of Code problem with just a shell script and widely-available utility programs, but that doesn't mean you should.",
+    "source": "Alex Shank"
   },
-  "description": "TODO"
+  "description": "A very straightforward problem involving sorting and aggregation. Took some time to ask Claude for an overview of the zsh shell environment and how to implement common AoC patterns by composing utility programs like awk and bc."
 }
